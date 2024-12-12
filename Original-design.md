@@ -1,0 +1,1 @@
+See also this figma: https://www.figma.com/design/JzKkkbFOCyjGB9lSSwgzAb/FAF
