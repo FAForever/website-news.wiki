@@ -1,4 +1,4 @@
-# Frontmatter & Liquid
+# Compile time
 
 Jekyll is a static site generator. The documentation provided by Jekyll is good in general. With this introduction we provide a few technical details that may not be directly obvious. I assume that you are a programmer and therefore is familiar with various programming concepts.
 
