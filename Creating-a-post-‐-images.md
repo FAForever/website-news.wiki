@@ -1,0 +1,10 @@
+## Technical references
+
+- [Responsive images](https://developer.mozilla.org/en-US/docs/Web/HTML/Responsive_images#active_learning_implementing_your_own_responsive_images)
+- [Jank-free page loading](https://blog.logrocket.com/jank-free-page-loading-with-media-aspect-ratios/)
+
+### HTML
+
+- [img tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
+- [source tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/source)
+- [picture tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture)
