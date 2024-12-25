@@ -8,7 +8,7 @@
 
 ### Jekyll plugins
 
-- [resize](https://github.com/MichaelCurrin/jekyll-resize)
+- [jekyll-resize](https://github.com/MichaelCurrin/jekyll-resize)
 
 ### HTML
 
