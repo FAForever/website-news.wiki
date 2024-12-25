@@ -16,8 +16,8 @@ These posts have different requirements:
 
 When you add an image you need to add in three different versions of that image:
 
-- An image with the text and an aspect ratio of 16:9 (full hd). This covers featured (1) and regular (2) posts.
-- An image with the text and an aspect ratio of 1:1 (square). This covers short posts (3).
+- An image with the text and an aspect ratio of 16:9 (full hd). This covers featured and regular posts.
+- An image with the text and an aspect ratio of 1:1 (square). This covers short posts.
 - An image without the text and an aspect ratio of 1:1 (square). This covers event posts.
 
 The following resolutions are recommended:
