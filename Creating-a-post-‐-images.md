@@ -1,13 +1,13 @@
 # Introduction
 
-Every post must have an image. In a post this is called the `thumbnail`. The value of the `thumbnail` should be the file name that you want to use as an image. A post can be used in three different aspects:
+Every post must have an image. In a post this is called the `thumbnail`. The value of the `thumbnail` should be the file name that you want to use as an image. There are different type of posts:
 
 - As a featured post. As found in the news hub.
 - As a regular post. As found in the news hub.
 - As a short post. As found in the archive.
 - As an event post. As found in the news hub.
 
-These posts have different requirements:
+These type of posts have different requirements for the thumbnails:
 
 - As a featured post uses an image with a ratio of 16:9 (full hd).
 - As a regular post uses an image with a ratio of 16:9 (full hd).
