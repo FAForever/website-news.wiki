@@ -4,13 +4,13 @@ IcoMoon is a tool to turn a collection of icons into a font. You can then access
 
 ## Add new icons
 
-You can use the [app of IcoMoon](https://icomoon.io/app/) to add new icons. 
+You can use the [app of IcoMoon](https://icomoon.io/app/) to add new icons. Take the following steps in the app:
 
 - 1) Import the current set of icons. You can find this in the [config](https://github.com/Garanas/Newshub/tree/main/config) folder. 
-- 2) Add the icons to the selection.
+- 2) Update the selection of icons.
 - 3) Generate the font and download the result.
 
-The download is a zip file. Unpack the zip file. Inside the folder of the unpacked zip file you'll find various files and folders:
+The download is a zip file. Unpack the zip file. Inside the folder of the unpacked zip file you'll find various files and folders. Take the following steps to update the selection of the website:
 
 - 1) Move the content of the fonts folder into the [fonts](https://github.com/Garanas/Newshub/tree/main/assets/fonts) folder of the repository. Override existing fonts with the same name.
 - 2) Open the `style.css` file. Copy all `.icon-XYZ:before` classes that are at the bottom of the file. Overwrite all existing classes from the [_icomoon.scss](https://github.com/Garanas/Newshub/tree/main/_sass/_icomoon.scss) file. 
