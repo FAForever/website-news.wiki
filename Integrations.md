@@ -14,8 +14,9 @@ The download is a zip file. Unpack the zip file. Inside the folder of the unpack
 
 - 1) Move the content of the fonts folder into the [fonts](https://github.com/Garanas/Newshub/tree/main/assets/fonts) folder of the repository. Override existing fonts with the same name.
 - 2) Open the `style.css` file. Copy all `.icon-XYZ:before` classes that are at the bottom of the file. Overwrite all existing classes from the [_icomoon.scss](https://github.com/Garanas/Newshub/tree/main/_sass/_icomoon.scss) file. 
+- 3) rename the `selection.json` file to `icomoon.json` and overwrite the `icomoon.json` file in the [config](https://github.com/Garanas/Newshub/tree/main/config) folder.
 
-As a sanity check: the git diff of the [_icomoon.scss](https://github.com/Garanas/Newshub/tree/main/_sass/_icomoon.scss) should represent the changes amde in the selection of the [app of IcoMoon](https://icomoon.io/app/).
+As a sanity check: the git diff of the [_icomoon.scss](https://github.com/Garanas/Newshub/tree/main/_sass/_icomoon.scss) should represent the changes made via the [app of IcoMoon](https://icomoon.io/app/).
 
 ## Reasoning
 
