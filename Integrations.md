@@ -32,4 +32,4 @@ IcoMoon is used for two reasons:
 
 > Why don't we use an account to use the Quick Usage service of IcoMoon?
 
-Because we do not want to throw around the credentials of it every time for every change of the icon set.
+Because we do not want to throw around the credentials of it for every change of the icon set.
