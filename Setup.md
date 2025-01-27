@@ -1,6 +1,6 @@
 In this article you'll learn everything you need to run the website on your local computer. The audience of this article are content maintainers of the website. However, developers that are unfamiliar with the setup of the website may find this article useful too.
 
-# Content maintainers
+# For content maintainers
 
 This section is intentionally simplified. It provides additional context at various stages. If you're just interested in creating content such as a news item then this section provides all the tooling you need to get started.
 
@@ -38,12 +38,28 @@ jekyll -v
 
 If they all respond with a version number then you're good to proceed.
 
-### Running the website
+### Retrieving the source of the website
 
+# For developers
 
+This section is in addition of everything that is mentioned in the section for content maintainers.
 
-## Linux
+## Windows
 
-I have no computer running a Linux distribution at the moment. If you do and you're interested in writing this section then please let us know by creating a GitHub issue.
+### Tooling
 
-# Developers
+The following tooling is necessary to install additional tooling:
+
+- [Node](https://nodejs.org/en/download/): Node is a package manager for (primarily) JavaScript libraries.
+
+Make sure to install the node packages via `node install`. You can now use the scripts defined in the `package.json` to simplify some of the workflow. 
+
+# FAQ
+
+## What about Linux?
+
+Everything I mentioned should work on Linux just fine. Linux users tend to be power users that like to fight with the entire world at once. Therefore I assume you have the ability to translate the windows instructions to something that works on Linux.
+
+## What about MacOS?
+
+What about it? You get what you paid for mate.
