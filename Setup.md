@@ -1,14 +1,10 @@
 In this article you'll learn everything you need to run the website on your local computer. The audience of this article are content maintainers of the website. However, developers that are unfamiliar with the setup of the website may find this article useful too.
 
-# For content maintainers
-
 This section is intentionally simplified. It provides additional context at various stages. If you're just interested in creating content such as a news item then this section provides all the tooling you need to get started.
 
 If you have not done so yet then [sign up](https://github.com/signup) for an account for GitHub. You'll need this later in the process.
 
-## Windows
-
-### Tooling
+# Tooling
 
 The following tooling is necessary to interact with GitHub:
 
@@ -38,27 +34,25 @@ jekyll -v
 
 If they all respond with a version number then you're good to proceed.
 
-### Retrieving the source of the website
+# Retrieving the source of the website
 
 In this section we'll download the source files to disk. You'll need a GitHub account for this section. Make sure that you are logged into your account.
 
-#### Forking the repository
+## Forking the repository
 
 Navigate to the [repository](https://github.com/FAForever/website-news) on GitHub. Fork the repository by clicking the fork button. It is to the right of the title of the repository. Throughout the forking process the default properties should suffice. 
 
 By forking the repository we create a playing ground where we can do whatever with no consequences to the actual repository. After the forking process is complete you should end up in the forked repository. You can confirm this by looking at the title of the page. Just below the title it should state it is forked, with a reference to the original repository.
 
-#### Cloning the repository
+## Cloning the repository
 
 
 
-# For developers
+# Notes for developers
 
 This section is in addition of everything that is mentioned in the section for content maintainers.
 
-## Windows
-
-### Tooling
+## Tooling
 
 The following tooling is necessary to install additional tooling:
 
