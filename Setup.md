@@ -1,9 +1,4 @@
-In this article you'll learn everything you need to run the website on your local computer. The audience of this article is:
-
-- Content maintainers of the website.
-- Developers that are unfamiliar with the setup of the website.
-
-Therefore this article is split into a section for content maintainers and a section for developers. 
+In this article you'll learn everything you need to run the website on your local computer. The audience of this article are content maintainers of the website. However, developers that are unfamiliar with the setup of the website may find this article useful too.
 
 # Content maintainers
 
@@ -52,11 +47,3 @@ If they all respond with a version number then you're good to proceed.
 I have no computer running a Linux distribution at the moment. If you do and you're interested in writing this section then please let us know by creating a GitHub issue.
 
 # Developers
-
-## Windows
-
-### Tooling
-
-## Linux
-
-I have no computer running a Linux distribution at the moment. If you do and you're interested in writing this section then please let us know by creating a GitHub issue.
