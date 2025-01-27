@@ -9,6 +9,8 @@ Therefore this article is split into a section for content maintainers and a sec
 
 This section is intentionally simplified. It provides additional context at various stages. If you're just interested in creating content such as a news item then this section provides all the tooling you need to get started.
 
+If you have not done so yet then [sign up](https://github.com/signup) for an account for GitHub. You'll need this later in the process.
+
 ## Windows
 
 ### Tooling
