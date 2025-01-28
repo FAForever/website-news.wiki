@@ -10,7 +10,6 @@ The following tooling is necessary to interact with GitHub:
 
 - [Git](https://git-scm.com/): Git is a version control system.
 - [GitHub Desktop](https://desktop.github.com/download/): GitHub Desktop provides a user-friendly interface to interact with GitHub through Git.
-- [Visual Studio Code]() 
 
 The following tooling is necessary to build the website:
 
