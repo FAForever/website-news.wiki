@@ -55,19 +55,29 @@ In menu bar of GitHub Desktop navigate to `File -> Clone repository`. In the new
 
 Once the process is complete the interface of GitHub Desktop changes. It may start with a new dialog that asks you what your intentions are. If you're interested in maintaining the content of the news website then choose `To contribute to the parent project`. This hides a lot of technical details and simplifies the process of contributing for you.
 
+## Running the website locally
 
+Just below the menu bar of GitHub Desktop you should see the current repository. That current repository should be set to your fork of the news website. By right-clicking it a small submenu opens up. Click on 'Show in Explorer'. This will open the folder that the repository resides in.
+
+In the Windows Explorer open the `src` folder. You should find the following files in that folder:
+
+- `_setup-install.sh`: Runs `bundle install` with the current folder as the working directory.
+- `_setup-serve.sh`: Runs `bundle exec jekyll serve` with the current folder as the working directory. 
+
+These will help you with installing the packages and serving the website on your machine. You can (and should!) inspect the bash files in Notepad. Run the installation script first. Then run the serve script. The serve script may take a while to run initially. This is because it has to build the image cache.
+
+Assuming that no errors occured the serve script should end with something similar to:
+
+```
+Server address: http://127.0.0.1:4000
+Server running... press ctrl-c to stop.
+```
+
+If you open your browser and navigate to the address you'll see the news website. This instance is running locally on your machine. You're ready now to proceed.  
 
 # Notes for developers
 
-This section is in addition of everything that is mentioned in the section for content maintainers.
-
-## Tooling
-
-The following tooling is necessary to install additional tooling:
-
-- [Node](https://nodejs.org/en/download/): Node is a package manager for (primarily) JavaScript libraries.
-
-Make sure to install the node packages via `node install`. You can now use the scripts defined in the `package.json` to simplify some of the workflow. 
+As a developer you won't need much more configuration then what is mentioned in the section for content maintainers. The use of of a `package.json` implies the need of [Node](https://nodejs.org/en/download/), but that is only used during the Continuous Integration (CI) pipeline. Beyond a good IDE to work with Liquid there's no additional suggestions.
 
 # FAQ
 
