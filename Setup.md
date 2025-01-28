@@ -55,7 +55,7 @@ In menu bar of GitHub Desktop navigate to `File -> Clone repository`. In the new
 
 Once the process is complete the interface of GitHub Desktop changes. It may start with a new dialog that asks you what your intentions are. If you're interested in maintaining the content of the news website then choose `To contribute to the parent project`. This hides a lot of technical details and simplifies the process of contributing for you.
 
-## Running the website locally
+## Running the website
 
 Just below the menu bar of GitHub Desktop you should see the current repository. That current repository should be set to your fork of the news website. By right-clicking it a small submenu opens up. Click on 'Show in Explorer'. This will open the folder that the repository resides in.
 
