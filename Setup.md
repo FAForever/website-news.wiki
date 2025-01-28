@@ -66,14 +66,14 @@ In the Windows Explorer open the `src` folder. You should find the following fil
 
 These will help you with installing the packages and serving the website on your machine. You can (and should!) inspect the bash files in Notepad. Run the installation script first. Then run the serve script. The serve script may take a while to run initially. This is because it has to build the image cache.
 
-Assuming that no errors occured the serve script should end with something similar to:
+Assuming that no errors occurred, then the serve script should end with something similar to:
 
 ```
 Server address: http://127.0.0.1:4000
 Server running... press ctrl-c to stop.
 ```
 
-If you open your browser and navigate to the address you'll see the news website. This instance is running locally on your machine. You're ready now to proceed.  
+If you open your browser and navigate to the address you'll see the news website. This instance is running locally on your machine. You're ready now to proceed.  If you make changes to the source files, by for example creating a new post in the `_posts` folder, the website will rebuild and the changes will be visible after refreshing the page in your browser.
 
 # Notes for developers
 
