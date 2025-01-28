@@ -10,6 +10,7 @@ The following tooling is necessary to interact with GitHub:
 
 - [Git](https://git-scm.com/): Git is a version control system.
 - [GitHub Desktop](https://desktop.github.com/download/): GitHub Desktop provides a user-friendly interface to interact with GitHub through Git.
+- [Visual Studio Code]() 
 
 The following tooling is necessary to build the website:
 
@@ -36,15 +37,23 @@ If they all respond with a version number then you're good to proceed.
 
 # Retrieving the source of the website
 
-In this section we'll download the source files to disk. You'll need a GitHub account for this section. Make sure that you are logged into your account.
+In this section you'll create a personal instance of the website via forking. And then you'll download your instance with GitHub Desktop to your computer. Once the files are on your computer you're good to proceed to launch a local instance of the website.
 
 ## Forking the repository
 
 Navigate to the [repository](https://github.com/FAForever/website-news) on GitHub. Fork the repository by clicking the fork button. It is to the right of the title of the repository. Throughout the forking process the default properties should suffice. 
 
-By forking the repository we create a playing ground where we can do whatever with no consequences to the actual repository. After the forking process is complete you should end up in the forked repository. You can confirm this by looking at the title of the page. Just below the title it should state it is forked, with a reference to the original repository.
+By forking the repository we create a playing ground where we can do anything with no consequences to the actual repository. After the forking process is complete your browser tab should end up in the forked repository. You can confirm this by looking at the title of the repository. Just below the title it should state it is forked, with a reference to the original repository.
 
 ## Cloning the repository
+
+Open GitHub Desktop that you previously installed. In the menu bar navigate to `File -> Options`. In the new dialog open the `Accounts` tab. There you can login to your GitHub account. 
+
+Once you are logged in we are ready to clone your fork of the repository. By cloning it you download the files of the repository to your computer. 
+
+In menu bar of GitHub Desktop navigate to `File -> Clone repository`. In the new dialog it should already show the repository you just forked in the list with the label `Your repositories`. If you can not see the repository here then make sure that you have logged into the GitHub account that you previously forked the repository with. Choose a location to store the repository and its content. Then proceed to click on `Clone`.
+
+Once the process is complete the interface of GitHub Desktop changes. It may start with a new dialog that asks you what your intentions are. If you're interested in maintaining the content of the news website then choose `To contribute to the parent project`. This hides a lot of technical details and simplifies the process of contributing for you.
 
 
 
