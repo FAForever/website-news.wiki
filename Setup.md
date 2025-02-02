@@ -22,6 +22,7 @@ Ruby is required to install Jekyll and bundler. The link to Jekyll provides addi
 
 ```
 ruby -v
+gem -v
 ```
 
 If it returns you a version number then you are good to proceed. You can install Jekyll and Bundler by typing the following into a command prompt: 
