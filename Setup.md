@@ -13,11 +13,18 @@ The following tooling is necessary to interact with GitHub:
 
 The following tooling is necessary to build the website:
 
-- [Jekyll](https://jekyllrb.com/docs/installation/windows/): Jekyll is a static site generator. It is used to generate the website based on our content and configuration.
-- - [Ruby](https://rubyinstaller.org/downloads/): Ruby is the programming language that Jekyll is built in. We need it in order to run Jekyll.
+- [ImageMagick](https://imagemagick.org/script/download.php): ImageMagick is a free, open-source software suite, used for editing and manipulating digital images. It has an extensive command line interface. It is used by one of the [plugins](https://github.com/Garanas/jekyll-transcode-image-filters) of the website to automatically convert images to browser-friendly formats.
+- [Ruby](https://rubyinstaller.org/downloads/): Ruby is the programming language that Jekyll is built in. We need it in order to run Jekyll.
+- - [Jekyll](https://jekyllrb.com/docs/installation/windows/): Jekyll is a static site generator. It is used to generate the website based on our content and configuration.
 - - [Bundler](https://bundler.io/): Bundler is a package manager for Ruby. A package manager is in some fashion similar to the map or mod vault of FAForever. It helps us with managing dependencies.
 
-The link to Jekyll provides various instructions on how to install Jekyll via Ruby. Once Ruby is installed you can open the command line. You can do via the windows key and then typing `command prompt`. You can then install Jekyll and Bundler by typing:
+Ruby is required to install Jekyll and bundler. The link to Jekyll provides additional instructions on how to install Jekyll via Ruby. Open a command prompt. Confirm that Ruby is installed with:
+
+```
+ruby -v
+```
+
+If it returns you a version number then you are good to proceed. You can install Jekyll and Bundler by typing the following into a command prompt: 
 
 ```
 gem install jekyll bundler
@@ -27,7 +34,6 @@ Close all command prompts, then open a new command prompt. This refreshes the en
 
 ```
 git -v
-ruby -v
 bundler -v
 jekyll -v
 ```
