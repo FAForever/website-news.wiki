@@ -42,7 +42,7 @@ If they all respond with a version number then you're good to proceed.
 
 # Retrieving the source of the website
 
-In this section you'll create a personal instance of the website via forking. And then you'll download your instance with GitHub Desktop to your computer. Once the files are on your computer you're good to proceed to launch a local instance of the website.
+In this section you'll create a personal instance of the website via forking. Forking means that you are creation your own copy of a repository. A repository is a code base. Then you'll clone your copy of the repository with GitHub Desktop to your computer. Cloning a repository means that you are downloading the repository to your disk. Once the files are on your computer you're good to proceed to launch a local instance of the website. This allows you to preview your changes, such as a new news item.
 
 ## Forking the repository
 
