@@ -6,7 +6,7 @@ If you have not done so yet then [sign up](https://github.com/signup) for an acc
 
 # Windows
 
-This section is specifically for Windows users, however similar tooling is necessary for [Linux](#Ubuntu) and MacOS. 
+This section is specifically for Windows users, however similar tooling is necessary for [Linux](#Linux) and MacOS. 
 
 ## Tooling
 
@@ -85,7 +85,7 @@ Server running... press ctrl-c to stop.
 
 If you open your browser and navigate to the address you'll see the news website. This instance is running locally on your machine. You're ready now to proceed.  If you make changes to the source files, by for example creating a new post in the `_posts` folder, the website will rebuild and the changes will be visible after refreshing the page in your browser.
 
-# Ubuntu
+# Linux
 
 For Linux users it is a little more convenient. You can use the [official installation instructions](https://jekyllrb.com/docs/installation/ubuntu/) of Jekyll to have Ruby, Bundler and Jekyll working.
 
