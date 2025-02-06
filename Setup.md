@@ -83,15 +83,15 @@ Server running... press ctrl-c to stop.
 
 If you open your browser and navigate to the address you'll see the news website. This instance is running locally on your machine. You're ready now to proceed.  If you make changes to the source files, by for example creating a new post in the `_posts` folder, the website will rebuild and the changes will be visible after refreshing the page in your browser.
 
+# Ubuntu
+
+For Linux users it is a little more convenient. You can use the [official installation instructions](https://jekyllrb.com/docs/installation/ubuntu/) of Jekyll to have Ruby, Bundler and Jekyll working.
+
 # Notes for developers
 
 As a developer you won't need much more configuration then what is mentioned in the section for content maintainers. The use of of a `package.json` implies the need of [Node](https://nodejs.org/en/download/), but that is only used during the Continuous Integration (CI) pipeline. Beyond a good IDE to work with Liquid there's no additional suggestions.
 
 # FAQ
-
-## What about Linux?
-
-Everything I mentioned should work on Linux just fine. Linux users tend to be power users that like to fight with the entire world at once. Therefore I assume you have the ability to translate the windows instructions to something that works on Linux.
 
 ## What about MacOS?
 
