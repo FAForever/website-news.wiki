@@ -4,7 +4,9 @@ This section is intentionally simplified. It provides additional context at vari
 
 If you have not done so yet then [sign up](https://github.com/signup) for an account for GitHub. You'll need this later in the process.
 
-# Tooling
+# Windows
+
+## Tooling
 
 The following tooling is necessary to interact with GitHub:
 
@@ -41,17 +43,17 @@ jekyll -v
 
 If they all respond with a version number then you're good to proceed.
 
-# Retrieving the source of the website
+## Retrieving the source of the website
 
 In this section you'll create a personal instance of the website via forking. Forking means that you are creation your own copy of a repository. A repository is a code base. Then you'll clone your copy of the repository with GitHub Desktop to your computer. Cloning a repository means that you are downloading the repository to your disk. Once the files are on your computer you're good to proceed to launch a local instance of the website. This allows you to preview your changes, such as a new news item.
 
-## Forking the repository
+### Forking the repository
 
 Navigate to the [repository](https://github.com/FAForever/website-news) on GitHub. Fork the repository by clicking the fork button. It is to the right of the title of the repository. Throughout the forking process the default properties should suffice. 
 
 By forking the repository we create a playing ground where we can do anything with no consequences to the actual repository. After the forking process is complete your browser tab should end up in the forked repository. You can confirm this by looking at the title of the repository. Just below the title it should state it is forked, with a reference to the original repository.
 
-## Cloning the repository
+### Cloning the repository
 
 Open GitHub Desktop that you previously installed. In the menu bar navigate to `File -> Options`. In the new dialog open the `Accounts` tab. There you can login to your GitHub account. 
 
@@ -61,7 +63,7 @@ In menu bar of GitHub Desktop navigate to `File -> Clone repository`. In the new
 
 Once the process is complete the interface of GitHub Desktop changes. It may start with a new dialog that asks you what your intentions are. If you're interested in maintaining the content of the news website then choose `To contribute to the parent project`. This hides a lot of technical details and simplifies the process of contributing for you.
 
-## Running the website
+### Running the website
 
 Just below the menu bar of GitHub Desktop you should see the current repository. That current repository should be set to your fork of the news website. By right-clicking it a small submenu opens up. Click on 'Show in Explorer'. This will open the folder that the repository resides in.
 
