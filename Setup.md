@@ -6,6 +6,8 @@ If you have not done so yet then [sign up](https://github.com/signup) for an acc
 
 # Windows
 
+This section is specifically for Windows users, however similar tooling is necessary for [Linux](#Ubuntu) and MacOS. 
+
 ## Tooling
 
 The following tooling is necessary to interact with GitHub:
