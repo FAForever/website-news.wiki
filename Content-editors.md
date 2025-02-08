@@ -1,6 +1,6 @@
 In this article you'll learn everything you need to add content to the news website. This includes the creation of news items. If you have not setup the development environment yet then you can do so by first going through the [setup article](./setup).
 
-# Editor
+# Code Editor
 
 If you're unfamiliar with programming in general then I recommend you to use [Visual Studio code](https://code.visualstudio.com/). This editor provides us with everything that we need to make changes in a reliable fashion. For the remainder of this article we assume that you use Visual Studio Code.
 
