@@ -49,9 +49,11 @@ If they all respond with a version number then you're good to proceed.
 ## Linux 
 
 Github Desktop
+
 you can follow the installation instructions [here](https://github.com/shiftkey/desktop?tab=readme-ov-file#installation-via-package-manager) to install and setup Github Desktop.
 
 ImageMagick
+
 You can download the AppImage for ImageMagick [here](https://imagemagick.org/script/download.php)
 
 
