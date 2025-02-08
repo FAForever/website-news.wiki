@@ -54,6 +54,7 @@ You can follow the installation instructions [here](https://github.com/shiftkey/
 ImageMagick
 You can download the AppImage for ImageMagick [here](https://imagemagick.org/script/download.php)
 
+You can use the [official installation instructions](https://jekyllrb.com/docs/installation/ubuntu/) of Jekyll to have Ruby, Bundler and Jekyll working.
 
 ## Retrieving the source of the website
 
@@ -95,9 +96,6 @@ Server running... press ctrl-c to stop.
 
 If you open your browser and navigate to the address you'll see the news website. This instance is running locally on your machine. You're ready now to proceed.  If you make changes to the source files, by for example creating a new post in the `_posts` folder, the website will rebuild and the changes will be visible after refreshing the page in your browser.
 
-# Linux
-
-For Linux users it is a little more convenient. You can use the [official installation instructions](https://jekyllrb.com/docs/installation/ubuntu/) of Jekyll to have Ruby, Bundler and Jekyll working.
 
 # Notes for developers
 
