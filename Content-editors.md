@@ -64,3 +64,6 @@ Create a new branch in Git. Stage and commit your changes, this should only cont
 
 To deploy changes you can push the commits to `deploy/gh-pages` branch on the upstream repository. Any pushed commit will automatically generate a build.
 
+## Notes
+
+- There is currently a limit of one Featured post at a time, using this featured tag without removing the other featured post will cause your post to not appear.
