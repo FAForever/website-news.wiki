@@ -67,3 +67,4 @@ To deploy changes you can push the commits to `deploy/gh-pages` branch on the up
 ## Notes
 
 - There is currently a limit of one Featured post at a time, using this featured tag without removing the other featured post will cause your post to not appear.
+- The filename of the post you are making must follow the format the other files outline (yyyy-mm-dd-postname-md)
